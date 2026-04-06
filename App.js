@@ -1,10 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import Latihan1 from './components/module-latihan/latihan-1/index';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Latihan1></Latihan1>
       <StatusBar style="auto" />
     </View>
   );
